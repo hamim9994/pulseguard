@@ -1,9 +1,10 @@
 # Status — copilot (contracts, docs & QA)
 
-**Updated:** 2026-12-25 (README rewritten with screenshots + architecture diagram; `.env.example` restored)
+**Updated:** 2026-12-25 (repo published privately to GitHub `hamim9994/pulseguard`; README rewritten with screenshots + architecture diagram; `.env.example` restored)
 
 ## Done
 
+- Published the repo with GitHub Copilot CLI to private **https://github.com/hamim9994/pulseguard** (2026-12-25): initial commit `385041a`, 103 files, branch `main`. Replaced `.env.example` `DATABASE_URL` password with placeholder `change-me` after Copilot's secret scan flagged it matching `.env.local`; `.env.local`, `secrets/`, `.pgdata/`, `.next/`, `node_modules/`, `screenshots/` remain untracked. No Vercel/deployment created. See `docs/HANDOFF.md`.
 - Rewrote root `README.md` (2026-12-25) with a screenshot gallery, architecture diagram and data flow, demo/live setup, firmware, alert rules, API, verification, security and limitations. Added `docs/images/{dashboard-overview,public-live,alert-history,device-settings}.png` (from curated demo screenshots) and hand-authored `docs/images/architecture.svg`. Restored missing `.env.example` from the previous session log and verified its contents against env/code. See `docs/HANDOFF.md`.
 - Rewrote the root `README.md` as a professional, contributor-facing guide:
   - zero-config demo quick start
@@ -39,7 +40,7 @@
 
 1. Keep `docs/CONTRACTS.md` and the README in sync with API/RTDB/DB/env changes.
 2. Extend `live-check.mjs` with real push-subscription checks once a headful browser flow is available.
-3. `git init` + first commit (workspace is still not a git repo; make sure `.env.local`, `secrets/`, `.pgdata/` stay ignored).
+3. Keep `main` pushed to the private remote `hamim9994/pulseguard`; never commit `.env.local`, `secrets/`, `.pgdata/`, `.next/`, `node_modules/` or `screenshots/`.
 
 ## Blockers
 

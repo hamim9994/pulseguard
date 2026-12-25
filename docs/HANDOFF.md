@@ -1,12 +1,20 @@
 # PulseGuard — Handoff
 
-**Last updated:** 2026-12-25 (README rewritten with demo screenshots + architecture diagram; `.env.example` restored; live stack running on :3100, device online since 09:37:44)
+**Last updated:** 2026-12-25 (published as private GitHub repo `hamim9994/pulseguard`; README rewrite with screenshots + architecture diagram; `.env.example` restored; live stack running on :3100, device online since 09:37:44)
 
 Read this first, then your own `docs/STATUS/<agent>.md`, then `docs/SPEC.md` and `docs/CONTRACTS.md`.
 
 ---
 
 ## What was just done
+
+### GitHub publish (2026-12-25, latest)
+
+- Published the project with **GitHub Copilot CLI** (`copilot.exe` 1.0.129) to private repository **https://github.com/hamim9994/pulseguard** (`main`; workspace is a Git repo again with `origin` set, no Vercel/GitHub Pages deployment created).
+- Initial commit `385041a` (`feat: initialize PulseGuard repository`) contains 103 files. Copilot initialized `main`, scanned staged content for credentials, created the private repo through the GitHub API using the existing Git Credential Manager login, committed and pushed. `git ls-remote` and GitHub API confirmed the same commit and `private=true`.
+- Copilot's first preflight paused before committing because `.env.example`'s `DATABASE_URL` reused the local password from `.env.local`; the template now uses the placeholder `change-me` (`postgresql://pulseguard:change-me@127.0.0.1:5433/pulseguard`). Re-run passed with no credential matches.
+- Not tracked/committed (verified ignored): `.env.local`, `secrets/`, `.pgdata/`, `.next/`, `node_modules/`, `screenshots/`, `.vercel/`, `.agents/`, `.claude/`, `skills-lock.json`, `*.log`, `*.tsbuildinfo`. Included: `.env.example`, `README.md`, `docs/images/` (4 screenshots + `architecture.svg`), `app/`, `components/`, `lib/`, `db/`, `worker/`, `firmware/`, `scripts/` and docs.
+- The backend still runs locally only (PG 5433 + Next server on `:3100` + worker). Pushing to GitHub does not deploy or run the worker/database; do not connect Vercel unless the user explicitly asks.
 
 ### README rewrite with screenshots + architecture diagram (2026-12-25)
 
