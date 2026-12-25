@@ -5,6 +5,7 @@
 ## Done
 
 - Published the repo with GitHub Copilot CLI to private **https://github.com/hamim9994/pulseguard** (2026-12-25): initial commit `385041a`, 103 files, branch `main`. Replaced `.env.example` `DATABASE_URL` password with placeholder `change-me` after Copilot's secret scan flagged it matching `.env.local`; `.env.local`, `secrets/`, `.pgdata/`, `.next/`, `node_modules/`, `screenshots/` remain untracked. No Vercel/deployment created. See `docs/HANDOFF.md`.
+- Added `docs/images/hardware-prototype.jpeg` (copied from `screenshots/heardware.jpeg`) to the ESP32-C3 firmware section of `README.md` (2026-12-25).
 - Rewrote root `README.md` (2026-12-25) with a screenshot gallery, architecture diagram and data flow, demo/live setup, firmware, alert rules, API, verification, security and limitations. Added `docs/images/{dashboard-overview,public-live,alert-history,device-settings}.png` (from curated demo screenshots) and hand-authored `docs/images/architecture.svg`. Restored missing `.env.example` from the previous session log and verified its contents against env/code. See `docs/HANDOFF.md`.
 - Rewrote the root `README.md` as a professional, contributor-facing guide:
   - zero-config demo quick start

@@ -41,7 +41,7 @@ PulseGuard is an end-to-end health-monitoring prototype. A wearable built on an 
 
 ## Screenshots
 
-All screenshots below are from **demo mode**, which uses realistic fixture data and browser-simulated vitals. No credentials are required to reproduce them.
+All UI screenshots in this gallery are from **demo mode**, which uses realistic fixture data and browser-simulated vitals. No credentials are required to reproduce them.
 
 <table>
   <tr>
@@ -219,6 +219,10 @@ Sketch: [`firmware/pulseguard_esp32c3/pulseguard_esp32c3.ino`](firmware/pulsegua
 Full wiring, library versions, flashing, portal behavior and serial diagnostics: [`firmware/README.md`](firmware/README.md)
 
 **Hardware:** ESP32-C3 SuperMini, MAX30100 pulse oximeter, MPU6050 accelerometer/gyro, SSD1306 0.96" OLED, active-low SOS button.
+
+![PulseGuard ESP32-C3 hardware prototype on a breadboard](docs/images/hardware-prototype.jpeg)
+
+<sub>Breadboard prototype: ESP32-C3 SuperMini, MAX30100 pulse oximeter, MPU6050 accelerometer/gyro, SSD1306 OLED and GPIO10 SOS pushbutton.</sub>
 
 | Signal | ESP32-C3 pin | Notes |
 | --- | --- | --- |

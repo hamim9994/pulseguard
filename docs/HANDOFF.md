@@ -19,8 +19,9 @@ Read this first, then your own `docs/STATUS/<agent>.md`, then `docs/SPEC.md` and
 ### README rewrite with screenshots + architecture diagram (2026-12-25)
 
 - Rewrote the root [`README.md`](../README.md) as a contributor-facing guide: product summary, screenshot gallery, architecture diagram and data flow, zero-config demo quick start, step-by-step live mode (env, PostgreSQL, Firebase rules, build/run, worker, simulator, Web Push), ESP32-C3 wiring/behavior, alert-rules table, routes/API, verification commands, scripts, project layout, security/privacy, limitations and documentation links.
+- Added the hardware prototype photo (`screenshots/heardware.jpeg` → `docs/images/hardware-prototype.jpeg`) to the ESP32-C3 firmware section of `README.md`.
 - Added README images under [`docs/images/`](../docs/images):
-  - `dashboard-overview.png`, `public-live.png`, `alert-history.png`, `device-settings.png` — copied from the curated 1440px demo-mode captures in `screenshots/` (user chose existing demo screenshots plus a diagram; no hardware photo).
+  - `dashboard-overview.png`, `public-live.png`, `alert-history.png`, `device-settings.png` — copied from the curated 1440px demo-mode captures in `screenshots/` (user chose existing demo screenshots plus a diagram; hardware photo added on 2026-12-25 from `screenshots/heardware.jpeg`).
   - `architecture.svg` — hand-authored 1280×700 SVG showing wearable/simulator → private RTDB → worker (validate, alert engine, PostgreSQL, public projection, Web Push) → public RTDB → browsers, plus caregiver browser ↔ Next.js app ↔ PostgreSQL. Rendered in headless Chrome to verify layout/labels.
 - Restored root `.env.example`, which was missing from the workspace after the Copilot rollback. Content was recovered from the Copilot session event log and checked against `lib/server/env.ts`, `lib/firebase/*`, `worker/index.ts` and the QA scripts; it matches the 60 s offline default and `heartrealtime` Firebase config and contains no real credentials.
 - Synced [`firmware/README.md`](../firmware/README.md) with the flashed 2026-12-24 build and the MPU burst-validation / MAX30100 FIFO-recovery / temporary raw-diagnostic behavior.
