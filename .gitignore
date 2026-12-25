@@ -1,0 +1,35 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+
+# Generated Next.js / TypeScript files
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment and credentials
+.env*
+!.env.example
+secrets/
+service-account*.json
+*.pem
+*.key
+
+# Local databases and generated test artifacts
+.pgdata/
+screenshots/
+test-results/
+playwright-report/
+*.log
+
+# Vercel project metadata
+.vercel/
+
+# Copilot / agent-generated skill metadata
+.agents/
+.claude/
+skills-lock.json
+
+# OS/editor files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "devices": {
+      "$deviceId": {
+        "live": {
+          ".read": false,
+          ".write": true,
+          ".validate": "newData.hasChildren(['heartRate', 'spo2']) || newData.hasChildren(['hr', 'spo2'])"
+        }
+      }
+    },
+    "public": {
+      "$publicId": {
+        ".read": true,
+        ".write": false
+      }
+    }
+  }
+}

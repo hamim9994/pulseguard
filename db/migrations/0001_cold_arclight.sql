@@ -1,0 +1,1 @@
+ALTER TABLE "devices" ALTER COLUMN "offline_after_seconds" SET DEFAULT 60;
